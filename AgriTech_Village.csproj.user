@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="View\Addcrop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\AddInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\AdminAddCrops.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\AdminAddInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\AdminUserManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\AssignTask.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\FarmerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\FarmerHelpRequest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\FarmerTask.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\FarmerViewCrops.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\ForgotPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\ManagerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\ManagerHelp&amp;Req.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\Signup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,919 @@
+C:\Users\HP\Downloads\New folder\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\HP\Downloads\New folder\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\HP\Downloads\New folder\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\HP\Downloads\New folder\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\New folder\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Accounts.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Addcrop.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AddInventory.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AdminAccounts.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AdminAddCrops.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AdminAddInventory.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AdminDashboard.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AdminUserManagement.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssignTask.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.FarmerDashboard.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.FarmerHelpRequest.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.FarmerTask.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.FarmerViewCrops.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.ForgotPassword.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Login.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.ManagerDashboard.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Signup.resources
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\HP\Downloads\New folder\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\OneDrive\Desktop\projects\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\HP\Downloads\New folder (4)\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\mdtar\Downloads\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+F:\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+F:\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+F:\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+F:\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+F:\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+F:\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+F:\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+F:\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\HP\Downloads\new1\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+E:\C#_Final_Project_AgriTech Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\mdtar\OneDrive\Desktop\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Accounts.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAccounts.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\HP\Downloads\final.AgriTech_Village\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\refint\AgriTech_Village.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.exe
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.deps.json
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.runtimeconfig.json
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\AgriTech_Village.pdb
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.Properties.Resources.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Addcrop.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AddInventory.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddCrops.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminAddInventory.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminDashboard.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AdminUserManagement.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.AssignTask.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerDashboard.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerHelpRequest.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerTask.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.FarmerViewCrops.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ForgotPassword.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Login.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerDashboard.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.ManagerHelp_Req.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.View.Signup.resources
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.AssemblyInfo.cs
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech.C2AF87F7.Up2Date
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\AgriTech_Village.genruntimeconfig.cache
+C:\Users\HP\Downloads\AgriTech_Village (2)\AgriTech_Village\AgriTech_Village\obj\Debug\net8.0-windows\ref\AgriTech_Village.dll
